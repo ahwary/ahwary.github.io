@@ -110,6 +110,15 @@ body {
   font-size: clamp(2.25rem, 5vw, 4.25rem);
 }
 
+.hero-lead {
+  max-width: 760px;
+  margin: 0 0 .9rem;
+  font-size: clamp(1.18rem, 2vw, 1.55rem);
+  line-height: 1.45;
+  color: #304255;
+  font-weight: 700;
+}
+
 .section h2 {
   font-size: clamp(1.9rem, 4vw, 3rem);
 }
