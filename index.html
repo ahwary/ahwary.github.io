@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ahmed Hwary | AI Portfolio</title>
+  <meta name="description" content="Portfolio of Ahmed Hwary, Artificial Intelligence bachelor student in Germany focused on AI, data science and software engineering." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a class="logo" href="#top">AH</a>
+      <button class="menu-toggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">Artificial Intelligence Bachelor Student - Deggendorf, Germany</p>
+        <h1>AI student building computer vision, machine learning and software projects.</h1>
+        <p class="hero-text">I am Ahmed Hwary, an Artificial Intelligence bachelor student at Deggendorf Institute of Technology with a Computer Science foundation from Egypt. I am looking for an internship in Germany in AI, data science, software engineering or IT-related roles.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#projects">View projects</a>
+          <a class="btn secondary" href="mailto:ahwaryy10@gmail.com">Contact me</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <figure class="portrait-card">
+          <img src="assets/img/ahmed-hwary.jpg" alt="Ahmed Hwary portrait">
+        </figure>
+        <div class="panel-card">
+          <span class="panel-number">10</span>
+          <span>Cleaned project repositories prepared</span>
+        </div>
+        <div class="panel-card">
+          <span class="panel-number">85</span>
+          <span>ECTS recognized before continuing the degree</span>
+        </div>
+        <div class="panel-card">
+          <span class="panel-number">B1</span>
+          <span>German + C1 English</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section container">
+      <div class="section-heading">
+        <p class="eyebrow">Portfolio</p>
+        <h2>Selected Projects</h2>
+        <p>These cards summarize the cleaned public GitHub repositories prepared for internship applications.</p>
+      </div>
+      <div class="filters" aria-label="Project categories">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="Computer Vision">Computer Vision</button>
+        <button class="filter" data-filter="Deep Learning">Deep Learning</button>
+        <button class="filter" data-filter="Machine Learning">Machine Learning</button>
+        <button class="filter" data-filter="Software Engineering">Software Engineering</button>
+        <button class="filter" data-filter="Internet Technologies">Web / Chatbot</button>
+      </div>
+      <div class="project-grid">
+        
+          <article class="project-card" data-category="Computer Vision">
+            <img src="assets/img/arabic-sign-language.png" alt="Arabic Sign Language Recognition preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Computer Vision</span><a href="https://github.com/ahwary/arabic-sign-language-recognition">GitHub repo</a></div>
+              <h3>Arabic Sign Language Recognition</h3>
+              <p>Recognition pipeline for Arabic sign-language letters using a 32-class image dataset with YOLO assets and a Streamlit demo.</p>
+              <ul><li>32 classes, 14,202 images, 14,208 bounding boxes</li><li>EDA, class balance analysis, prediction examples and demo interface</li><li>Clean public repository now available</li></ul>
+              <div class="tags"><span>Python</span><span>YOLOv8</span><span>OpenCV</span><span>Streamlit</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Deep Learning">
+            <img src="assets/img/fashion-mnist.png" alt="Fashion MNIST Classification preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Deep Learning</span><a href="https://github.com/ahwary/fashion-mnist-cnn-mobilenet">GitHub repo</a></div>
+              <h3>Fashion MNIST Classification</h3>
+              <p>Benchmark comparing a custom CNN against MobileNetV2 transfer learning for binary and multiclass Fashion MNIST classification.</p>
+              <ul><li>99.93% binary CNN test accuracy</li><li>99.61% MobileNetV2 binary test accuracy</li><li>92.53% multiclass CNN test accuracy</li></ul>
+              <div class="tags"><span>TensorFlow</span><span>Keras</span><span>CNN</span><span>MobileNetV2</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Machine Learning">
+            <img src="assets/img/fertility-ml.png" alt="Fertility Diagnosis ML Evaluation preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Machine Learning</span><a href="https://github.com/ahwary/fertility-diagnosis-ml-evaluation">GitHub repo</a></div>
+              <h3>Fertility Diagnosis ML Evaluation</h3>
+              <p>Evaluation of lifestyle and medical factors for fertility diagnosis with multiple classifiers and careful handling of class imbalance.</p>
+              <ul><li>Compared SVM, Random Forest, Logistic Regression, kNN and baseline models</li><li>Used balanced accuracy, sensitivity, specificity, F1, AUROC and confusion matrices</li><li>Best test AUROC observed: 0.889 with SVM on the final split</li></ul>
+              <div class="tags"><span>scikit-learn</span><span>pandas</span><span>Model Evaluation</span><span>Healthcare Data</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Assistant Systems">
+            <img src="assets/img/sleep-assistant.png" alt="Sleep Quality Assistant System preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Assistant Systems</span><a href="https://github.com/ahwary/sleep-quality-assistant-system">GitHub repo</a></div>
+              <h3>Sleep Quality Assistant System</h3>
+              <p>Predictive assistant system that estimates sleep quality and sleep duration from lifestyle inputs and gives recommendation feedback.</p>
+              <ul><li>Classification: good/poor sleep quality</li><li>Regression: estimated sleep duration</li><li>Rule-based chatbot and optional speech input/output</li></ul>
+              <div class="tags"><span>Streamlit</span><span>scikit-learn</span><span>Logistic Regression</span><span>Ridge Regression</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Software Engineering">
+            <img src="assets/img/hedge-trimmer.png" alt="Electric Hedge Trimmer - Cutting Speed Control preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Software Engineering</span><a href="https://github.com/ahwary/electric-hedge-trimmer-speed-control">GitHub repo</a></div>
+              <h3>Electric Hedge Trimmer - Cutting Speed Control</h3>
+              <p>Software-engineering project simulating cutting-speed control with safety lock, load, battery and error handling modules.</p>
+              <ul><li>Layered architecture with HedgeTrimmer facade</li><li>Requirements, architecture, traceability matrix, demos and tests</li><li>43 tests passed with 97% coverage</li></ul>
+              <div class="tags"><span>Python</span><span>pytest</span><span>Architecture</span><span>Traceability</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Internet Technologies">
+            <img src="assets/img/movie-chatbot.png" alt="Movie Recommender Chatbot preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Internet Technologies</span><a href="https://github.com/ahwary/movie-recommender-chatbot">GitHub repo</a></div>
+              <h3>Movie Recommender Chatbot</h3>
+              <p>Full-stack chat interface that recommends movies through intent matching, fallback handling and conversational flow.</p>
+              <ul><li>React frontend with landing page, typing state, reset and export</li><li>Flask + WebSocket backend</li><li>Intent JSON for genre and preference matching</li></ul>
+              <div class="tags"><span>React</span><span>Flask</span><span>WebSockets</span><span>Chatbot</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Simulation">
+            <img src="assets/img/hospital-er.png" alt="Hospital ER Simulation preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Simulation</span><a href="https://github.com/ahwary/hospital-er-simulation">GitHub repo</a></div>
+              <h3>Hospital ER Simulation</h3>
+              <p>Discrete-event simulation of an emergency room with patient priorities, nurse/doctor resources and bottleneck visualization.</p>
+              <ul><li>Basic and enhanced simulation versions</li><li>Resource utilization and waiting-time analysis</li><li>Dashboard output for simulation review</li></ul>
+              <div class="tags"><span>Python</span><span>NumPy</span><span>pandas</span><span>Matplotlib</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="OOP / Desktop App">
+            <img src="assets/img/metro-system.png" alt="Metro Reservation System preview">
+            <div class="project-body">
+              <div class="project-meta"><span>OOP / Desktop App</span><a href="https://github.com/ahwary/metro-reservation-system">GitHub repo</a></div>
+              <h3>Metro Reservation System</h3>
+              <p>Desktop reservation system with user sign-up/login, metro booking, reservation data and admin management.</p>
+              <ul><li>JavaFX interface with multiple screens</li><li>MySQL schema for users, metro details and reservations</li><li>Admin login and management workflows</li></ul>
+              <div class="tags"><span>Java</span><span>JavaFX</span><span>MySQL</span><span>OOP</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Software Engineering">
+            <img src="assets/img/insurance-workflow.png" alt="Insurance Company Workflow preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Software Engineering</span><a href="https://github.com/ahwary/insurance-workflow-design">GitHub repo</a></div>
+              <h3>Insurance Company Workflow</h3>
+              <p>Software-engineering workflow design for insurance policies, claims, risk assessment and customer support.</p>
+              <ul><li>Context diagram, DFD, ERD, use-case, class, state, activity and sequence diagrams</li><li>Java/MySQL/JDBC/JavaFX stack proposed</li><li>Test cases for policy creation, quote generation and confirmation</li></ul>
+              <div class="tags"><span>Requirements</span><span>UML</span><span>DFD</span><span>ERD</span></div>
+            </div>
+          </article>
+
+          <article class="project-card" data-category="Web Programming">
+            <img src="assets/img/university-website.png" alt="University Website preview">
+            <div class="project-body">
+              <div class="project-meta"><span>Web Programming</span><a href="https://github.com/ahwary/university-website">GitHub repo</a></div>
+              <h3>University Website</h3>
+              <p>Multi-page university website project with course pages, application flow, feedback page and responsive navigation logic.</p>
+              <ul><li>Pages for home, courses, about, feedback and apply now</li><li>JavaScript slideshow and date/footer behavior</li><li>Structured stylesheets and assets</li></ul>
+              <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>PHP/MySQL concepts</span></div>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section skills-section">
+      <div class="container two-column">
+        <div>
+          <p class="eyebrow">Skills</p>
+          <h2>Technical stack</h2>
+          <p>Based on coursework and projects across AI, computer vision, machine learning, software engineering, simulation and web technologies.</p>
+        </div>
+        <div class="skills-grid">
+          <div><h3>AI & Data</h3><p>Machine learning, deep learning, computer vision, classification, regression, evaluation metrics, data analysis.</p></div>
+          <div><h3>Python ML Tools</h3><p>TensorFlow/Keras, scikit-learn, OpenCV, YOLOv8, NumPy, pandas, Matplotlib, Streamlit.</p></div>
+          <div><h3>Software / Web</h3><p>Java, JavaFX, Python, React, Flask, WebSockets, JavaScript, HTML, CSS, PHP concepts.</p></div>
+          <div><h3>Engineering</h3><p>OOP, UML, requirements, DFD/ERD, architecture docs, pytest, traceability and technical documentation.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section container two-column">
+      <div>
+        <p class="eyebrow">Education</p>
+        <h2>Education</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item"><span>10/2025 - expected 2028</span><h3>B.Sc. Artificial Intelligence</h3><p>Deggendorf Institute of Technology, Germany. Current average grade: 2.1. Transferred with recognized Computer Science coursework from Egypt.</p></div>
+        <div class="timeline-item"><span>2022 - 2025</span><h3>Computer Science Studies</h3><p>Arab Academy for Science, Technology and Maritime Transport, Egypt.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container contact-card">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Open to internship opportunities in Germany.</h2>
+          <p>AI, data science, software engineering or IT-related roles.</p>
+        </div>
+        <div class="contact-links">
+          <a href="mailto:ahwaryy10@gmail.com">ahwaryy10@gmail.com</a>
+          <a href="tel:+491625777497">+49 162 5777497</a>
+          <a href="https://linkedin.com/in/ahmed-hwary-61b5522a2">LinkedIn</a>
+          <a href="https://github.com/ahwary">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

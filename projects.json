@@ -1,0 +1,192 @@
+[
+  {
+    "title": "Arabic Sign Language Recognition",
+    "slug": "arabic-sign-language",
+    "category": "Computer Vision",
+    "tags": [
+      "Python",
+      "YOLOv8",
+      "OpenCV",
+      "Streamlit"
+    ],
+    "summary": "Recognition pipeline for Arabic sign-language letters using a 32-class image dataset with YOLO assets and a Streamlit demo.",
+    "repository": "https://github.com/ahwary/arabic-sign-language-recognition",
+    "details": [
+      "32 classes, 14,202 images, 14,208 bounding boxes",
+      "EDA, class balance analysis, prediction examples and demo interface",
+      "Clean public repository now available"
+    ],
+    "image": "assets/img/arabic-sign-language.png"
+  },
+  {
+    "title": "Fashion MNIST Classification",
+    "slug": "fashion-mnist",
+    "category": "Deep Learning",
+    "tags": [
+      "TensorFlow",
+      "Keras",
+      "CNN",
+      "MobileNetV2"
+    ],
+    "summary": "Benchmark comparing a custom CNN against MobileNetV2 transfer learning for binary and multiclass Fashion MNIST classification.",
+    "repository": "https://github.com/ahwary/fashion-mnist-cnn-mobilenet",
+    "details": [
+      "99.93% binary CNN test accuracy",
+      "99.61% MobileNetV2 binary test accuracy",
+      "92.53% multiclass CNN test accuracy"
+    ],
+    "image": "assets/img/fashion-mnist.png"
+  },
+  {
+    "title": "Fertility Diagnosis ML Evaluation",
+    "slug": "fertility-ml",
+    "category": "Machine Learning",
+    "tags": [
+      "scikit-learn",
+      "pandas",
+      "Model Evaluation",
+      "Healthcare Data"
+    ],
+    "summary": "Evaluation of lifestyle and medical factors for fertility diagnosis with multiple classifiers and careful handling of class imbalance.",
+    "repository": "https://github.com/ahwary/fertility-diagnosis-ml-evaluation",
+    "details": [
+      "Compared SVM, Random Forest, Logistic Regression, kNN and baseline models",
+      "Used balanced accuracy, sensitivity, specificity, F1, AUROC and confusion matrices",
+      "Best test AUROC observed: 0.889 with SVM on the final split"
+    ],
+    "image": "assets/img/fertility-ml.png"
+  },
+  {
+    "title": "Sleep Quality Assistant System",
+    "slug": "sleep-assistant",
+    "category": "Assistant Systems",
+    "tags": [
+      "Streamlit",
+      "scikit-learn",
+      "Logistic Regression",
+      "Ridge Regression"
+    ],
+    "summary": "Predictive assistant system that estimates sleep quality and sleep duration from lifestyle inputs and gives recommendation feedback.",
+    "repository": "https://github.com/ahwary/sleep-quality-assistant-system",
+    "details": [
+      "Classification: good/poor sleep quality",
+      "Regression: estimated sleep duration",
+      "Rule-based chatbot and optional speech input/output"
+    ],
+    "image": "assets/img/sleep-assistant.png"
+  },
+  {
+    "title": "Electric Hedge Trimmer - Cutting Speed Control",
+    "slug": "hedge-trimmer",
+    "category": "Software Engineering",
+    "tags": [
+      "Python",
+      "pytest",
+      "Architecture",
+      "Traceability"
+    ],
+    "summary": "Software-engineering project simulating cutting-speed control with safety lock, load, battery and error handling modules.",
+    "repository": "https://github.com/ahwary/electric-hedge-trimmer-speed-control",
+    "details": [
+      "Layered architecture with HedgeTrimmer facade",
+      "Requirements, architecture, traceability matrix, demos and tests",
+      "43 tests passed with 97% coverage"
+    ],
+    "image": "assets/img/hedge-trimmer.png"
+  },
+  {
+    "title": "Movie Recommender Chatbot",
+    "slug": "movie-chatbot",
+    "category": "Internet Technologies",
+    "tags": [
+      "React",
+      "Flask",
+      "WebSockets",
+      "Chatbot"
+    ],
+    "summary": "Full-stack chat interface that recommends movies through intent matching, fallback handling and conversational flow.",
+    "repository": "https://github.com/ahwary/movie-recommender-chatbot",
+    "details": [
+      "React frontend with landing page, typing state, reset and export",
+      "Flask + WebSocket backend",
+      "Intent JSON for genre and preference matching"
+    ],
+    "image": "assets/img/movie-chatbot.png"
+  },
+  {
+    "title": "Hospital ER Simulation",
+    "slug": "hospital-er",
+    "category": "Simulation",
+    "tags": [
+      "Python",
+      "NumPy",
+      "pandas",
+      "Matplotlib"
+    ],
+    "summary": "Discrete-event simulation of an emergency room with patient priorities, nurse/doctor resources and bottleneck visualization.",
+    "repository": "https://github.com/ahwary/hospital-er-simulation",
+    "details": [
+      "Basic and enhanced simulation versions",
+      "Resource utilization and waiting-time analysis",
+      "Dashboard output for simulation review"
+    ],
+    "image": "assets/img/hospital-er.png"
+  },
+  {
+    "title": "Metro Reservation System",
+    "slug": "metro-system",
+    "category": "OOP / Desktop App",
+    "tags": [
+      "Java",
+      "JavaFX",
+      "MySQL",
+      "OOP"
+    ],
+    "summary": "Desktop reservation system with user sign-up/login, metro booking, reservation data and admin management.",
+    "repository": "https://github.com/ahwary/metro-reservation-system",
+    "details": [
+      "JavaFX interface with multiple screens",
+      "MySQL schema for users, metro details and reservations",
+      "Admin login and management workflows"
+    ],
+    "image": "assets/img/metro-system.png"
+  },
+  {
+    "title": "Insurance Company Workflow",
+    "slug": "insurance-workflow",
+    "category": "Software Engineering",
+    "tags": [
+      "Requirements",
+      "UML",
+      "DFD",
+      "ERD"
+    ],
+    "summary": "Software-engineering workflow design for insurance policies, claims, risk assessment and customer support.",
+    "repository": "https://github.com/ahwary/insurance-workflow-design",
+    "details": [
+      "Context diagram, DFD, ERD, use-case, class, state, activity and sequence diagrams",
+      "Java/MySQL/JDBC/JavaFX stack proposed",
+      "Test cases for policy creation, quote generation and confirmation"
+    ],
+    "image": "assets/img/insurance-workflow.png"
+  },
+  {
+    "title": "University Website",
+    "slug": "university-website",
+    "category": "Web Programming",
+    "tags": [
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "PHP/MySQL concepts"
+    ],
+    "summary": "Multi-page university website project with course pages, application flow, feedback page and responsive navigation logic.",
+    "repository": "https://github.com/ahwary/university-website",
+    "details": [
+      "Pages for home, courses, about, feedback and apply now",
+      "JavaScript slideshow and date/footer behavior",
+      "Structured stylesheets and assets"
+    ],
+    "image": "assets/img/university-website.png"
+  }
+]
